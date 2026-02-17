@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>آینده‌تو — تست آمادگی مهاجرت</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="brand">✈️ آینده‌تو</div>
+  <nav class="main-nav" role="navigation" aria-label="Main">
+    <a href="#hero" class="nav-link">خانه</a>
+    <a href="about.html" class="nav-link">درباره ما</a>
+    <a href="terms.html" class="nav-link">قوانین</a>
+    <a href="#tester" class="btn primary start-btn">شروع تست</a>
+  </nav>
+</header>
+
+<section class="hero" id="hero">
+  <img src="https://github.com/Negarrmd/ayandeh-to/blob/main/banner.jpg?raw=true" alt="بنر اصلی" class="hero-img">
+  <div class="hero-overlay">
+    <div class="hero-box">
+      <p class="hero-message">یک قدم تا شروع زندگی جدید!</p>
+      <a href="#tester" class="start-btn">شروع تست</a>
+    </div>
+  </div>
+</section>
+
+<section class="motivation" id="motivation">
+  <h2>چند جملهٔ انگیزشی برای مسیر مهاجرت</h2>
+
+  <div class="motivational-grid">
+    <div class="motivation-item">
+      <img src="https://github.com/Negarrmd/ayandeh-to/blob/main/coun.jpg?raw=true" alt="انگیزشی 1" class="motivational-img">
+      <p class="motivation-text">یک قدم تا شروع زندگی جدیدت!</p>
+    </div>
+
+    <div class="motivation-item">
+      <img src="https://github.com/Negarrmd/ayandeh-to/blob/main/last.jpg?raw=true" alt="انگیزشی 2" class="motivational-img">
+      <p class="motivation-text">هر تلاش کوچک، تو را به هدف نزدیک‌تر می‌کند.</p>
+    </div>
+
+    <div class="motivation-item">
+      <img src="https://github.com/Negarrmd/ayandeh-to/blob/main/moti.jpg?raw=true" alt="انگیزشی 3" class="motivational-img">
+      <p class="motivation-text">با ایمان به خود، مسیرت را بساز!</p>
+    </div>
+  </div>
+</section>
+
+<h2 id="popularCountriesTitle">کشورهای محبوب برای مهاجرت</h2>
+<section class="countries" id="countries">
+  <div class="country-grid" id="countryGrid"></div>
+</section>
+
+<section class="tester" id="tester">
+  <div class="card">
+    <form id="testForm"></form>
+
+    <div class="controls">
+      <button id="submit" type="button" class="btn primary">مشاهده نتیجه</button>
+      <button id="reset" type="button" class="btn secondary">بازنشانی</button>
+    </div>
+
+    <div id="result"></div>
+
+    <div style="display:flex; justify-content:center; margin-top:20px;">
+      <div id="doughnut"></div>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  © ۲۰۲۵ آینده‌تو
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
